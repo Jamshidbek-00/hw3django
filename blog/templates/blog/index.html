@@ -1,0 +1,33 @@
+{% extends "base.html" %}
+{% load static %}
+{% block head %}
+    <link rel="stylesheet" href="{% static "blog/style.css" %}">
+{% endblock head %}
+{% block title %}
+    Index title 
+{% endblock title %}
+{% block content %}
+<div class="post-header">
+    <h2>So'ngi maqolalari</h2>
+    <p>Web developmentga oid maqolalar</p>
+</div>
+<div class="posts">
+    <div class="post">
+        <h3>Python Backend Dasturlashga Kirish</h3>
+        <p class="post-sana">15 Mart, 2024</p>
+        <p class="post-content">Python – boshlovchilar uchun eng qulay va kuchli backend tillaridan biridir. Avvaliga HTTP, server va API nima ekanini tushunib oling. Keyin Flask yoki FastAPI kabi engil framework bilan kichik REST API yozib ko‘ring. Har kuni biror kichik endpoint yozish – o‘rganishni tezlashtiradi.</p>
+    </div>
+
+    <div class="post">
+        <h3>Nega API Muhim?</h3>
+        <p class="post-sana">10 Mart, 2024</p>
+        <p class="post-content">API – backendning yuragi. U frontend bilan muloqot qiladi, ma’lumotlarni yuboradi va qaytaradi. Agar yaxshi API qursangiz, frontendchilar sizni qahramondek ko‘radi. Maslahat: Postman yoki Thunder Client’da API’laringizni test qilib turing – bu ishlab chiqarishda xatolarni kamaytiradi.</p>
+    </div>
+
+    <div class="post">
+        <h3>Birinchi Backend Loyihangiz</h3>
+        <p class="post-sana">5 Mart, 2024</p>
+        <p class="post-content">Birinchi backend loyihangizni yaratish – haqiqiy dasturchilikni his qilishning eng yaxshi usuli. Masalan, oddiy “To-do list” REST API qiling: foydalanuvchi yaratadi, o‘chiradi, yangilaydi. Kodni GitHub’ga yuklashni unutmang – portfolio uchun juda foydali!</p>
+    </div>
+</div>
+{% endblock content %}
